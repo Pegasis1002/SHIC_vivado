@@ -1,7 +1,7 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
-| Date             : Mon Mar 30 13:30:28 2026
+| Date             : Mon Mar 30 14:36:10 2026
 | Host             : MGM-ECT-SSL-PC02 running 64-bit major release  (build 9200)
 | Command          : report_power -file shic_top_power_routed.rpt -pb shic_top_power_summary_routed.pb -rpx shic_top_power_routed.rpx
 | Design           : shic_top
@@ -30,14 +30,14 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 4.129        |
+| Total On-Chip Power (W)  | 8.319        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 4.013        |
-| Device Static (W)        | 0.116        |
+| Dynamic (W)              | 8.159        |
+| Device Static (W)        | 0.161        |
 | Effective TJA (C/W)      | 4.6          |
-| Max Ambient (C)          | 66.2         |
-| Junction Temperature (C) | 43.8         |
+| Max Ambient (C)          | 47.0         |
+| Junction Temperature (C) | 63.0         |
 | Confidence Level         | Low          |
 | Setting File             | ---          |
 | Simulation Activity File | ---          |
@@ -52,16 +52,17 @@ Table of Contents
 +----------------+-----------+----------+-----------+-----------------+
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
-| Slice Logic    |     0.046 |       36 |       --- |             --- |
-|   LUT as Logic |     0.020 |        5 |     63400 |           <0.01 |
-|   CARRY4       |     0.012 |        5 |     15850 |            0.03 |
-|   Register     |     0.009 |       17 |    126800 |            0.01 |
+| Slice Logic    |     0.299 |      115 |       --- |             --- |
+|   LUT as Logic |     0.241 |       34 |     63400 |            0.05 |
+|   CARRY4       |     0.027 |       12 |     15850 |            0.08 |
+|   Register     |     0.024 |       51 |    126800 |            0.04 |
 |   BUFG         |     0.006 |        1 |        32 |            3.13 |
+|   F7/F8 Muxes  |    <0.001 |        3 |     63400 |           <0.01 |
 |   Others       |     0.000 |        4 |       --- |             --- |
-| Signals        |     0.105 |       31 |       --- |             --- |
-| I/O            |     3.862 |       16 |       210 |            7.62 |
-| Static Power   |     0.116 |          |           |                 |
-| Total          |     4.129 |          |           |                 |
+| Signals        |     0.357 |       98 |       --- |             --- |
+| I/O            |     7.503 |       17 |       210 |            8.10 |
+| Static Power   |     0.161 |          |           |                 |
+| Total          |     8.319 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -71,9 +72,9 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) |
 +-----------+-------------+-----------+-------------+------------+
-| Vccint    |       1.000 |     0.186 |       0.155 |      0.031 |
-| Vccaux    |       1.800 |     0.161 |       0.141 |      0.020 |
-| Vcco33    |       3.300 |     1.096 |       1.092 |      0.004 |
+| Vccint    |       1.000 |     0.726 |       0.660 |      0.066 |
+| Vccaux    |       1.800 |     0.299 |       0.275 |      0.024 |
+| Vcco33    |       3.300 |     2.126 |       2.122 |      0.004 |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |
 | Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |
 | Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |
@@ -138,8 +139,9 @@ Table of Contents
 +-----------+-----------+
 | Name      | Power (W) |
 +-----------+-----------+
-| shic_top  |     4.013 |
-|   display |     0.139 |
+| shic_top  |     8.159 |
+|   display |     0.220 |
+|   pc_reg  |     0.422 |
 +-----------+-----------+
 
 

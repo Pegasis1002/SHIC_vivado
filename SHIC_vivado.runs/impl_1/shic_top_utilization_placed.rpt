@@ -1,7 +1,7 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
-| Date         : Mon Mar 30 13:30:09 2026
+| Date         : Mon Mar 30 14:35:52 2026
 | Host         : MGM-ECT-SSL-PC02 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file shic_top_utilization_placed.rpt -pb shic_top_utilization_placed.pb
 | Design       : shic_top
@@ -31,13 +31,13 @@ Table of Contents
 +-------------------------+------+-------+-----------+-------+
 |        Site Type        | Used | Fixed | Available | Util% |
 +-------------------------+------+-------+-----------+-------+
-| Slice LUTs              |    5 |     0 |     63400 | <0.01 |
-|   LUT as Logic          |    5 |     0 |     63400 | <0.01 |
+| Slice LUTs              |   34 |     0 |     63400 |  0.05 |
+|   LUT as Logic          |   34 |     0 |     63400 |  0.05 |
 |   LUT as Memory         |    0 |     0 |     19000 |  0.00 |
-| Slice Registers         |   17 |     0 |    126800 |  0.01 |
-|   Register as Flip Flop |   17 |     0 |    126800 |  0.01 |
+| Slice Registers         |   51 |     0 |    126800 |  0.04 |
+|   Register as Flip Flop |   51 |     0 |    126800 |  0.04 |
 |   Register as Latch     |    0 |     0 |    126800 |  0.00 |
-| F7 Muxes                |    0 |     0 |     31700 |  0.00 |
+| F7 Muxes                |    3 |     0 |     31700 | <0.01 |
 | F8 Muxes                |    0 |     0 |     15850 |  0.00 |
 +-------------------------+------+-------+-----------+-------+
 
@@ -55,9 +55,9 @@ Table of Contents
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
 | 0     |          Yes |           - |          Set |
-| 0     |          Yes |           - |        Reset |
+| 6     |          Yes |           - |        Reset |
 | 0     |          Yes |         Set |            - |
-| 17    |          Yes |       Reset |            - |
+| 45    |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -67,21 +67,21 @@ Table of Contents
 +-------------------------------------------+------+-------+-----------+-------+
 |                 Site Type                 | Used | Fixed | Available | Util% |
 +-------------------------------------------+------+-------+-----------+-------+
-| Slice                                     |    6 |     0 |     15850 |  0.04 |
-|   SLICEL                                  |    6 |     0 |           |       |
-|   SLICEM                                  |    0 |     0 |           |       |
-| LUT as Logic                              |    5 |     0 |     63400 | <0.01 |
+| Slice                                     |   22 |     0 |     15850 |  0.14 |
+|   SLICEL                                  |   18 |     0 |           |       |
+|   SLICEM                                  |    4 |     0 |           |       |
+| LUT as Logic                              |   34 |     0 |     63400 |  0.05 |
 |   using O5 output only                    |    0 |       |           |       |
-|   using O6 output only                    |    1 |       |           |       |
-|   using O5 and O6                         |    4 |       |           |       |
+|   using O6 output only                    |   24 |       |           |       |
+|   using O5 and O6                         |   10 |       |           |       |
 | LUT as Memory                             |    0 |     0 |     19000 |  0.00 |
 |   LUT as Distributed RAM                  |    0 |     0 |           |       |
 |   LUT as Shift Register                   |    0 |     0 |           |       |
-| LUT Flip Flop Pairs                       |    1 |     0 |     63400 | <0.01 |
-|   fully used LUT-FF pairs                 |    0 |       |           |       |
-|   LUT-FF pairs with one unused LUT output |    1 |       |           |       |
-|   LUT-FF pairs with one unused Flip Flop  |    1 |       |           |       |
-| Unique Control Sets                       |    1 |       |           |       |
+| LUT Flip Flop Pairs                       |    5 |     0 |     63400 | <0.01 |
+|   fully used LUT-FF pairs                 |    2 |       |           |       |
+|   LUT-FF pairs with one unused LUT output |    3 |       |           |       |
+|   LUT-FF pairs with one unused Flip Flop  |    3 |       |           |       |
+| Unique Control Sets                       |    2 |       |           |       |
 +-------------------------------------------+------+-------+-----------+-------+
 * Note: Review the Control Sets Report for more information regarding control sets.
 
@@ -115,9 +115,9 @@ Table of Contents
 +-----------------------------+------+-------+-----------+-------+
 |          Site Type          | Used | Fixed | Available | Util% |
 +-----------------------------+------+-------+-----------+-------+
-| Bonded IOB                  |   16 |    16 |       210 |  7.62 |
+| Bonded IOB                  |   17 |    17 |       210 |  8.10 |
 |   IOB Master Pads           |   10 |       |           |       |
-|   IOB Slave Pads            |    4 |       |           |       |
+|   IOB Slave Pads            |    5 |       |           |       |
 | Bonded IPADs                |    0 |     0 |         2 |  0.00 |
 | PHY_CONTROL                 |    0 |     0 |         6 |  0.00 |
 | PHASER_REF                  |    0 |     0 |         6 |  0.00 |
@@ -173,12 +173,18 @@ Table of Contents
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| FDRE     |   17 |        Flop & Latch |
+| FDRE     |   45 |        Flop & Latch |
+| LUT6     |   18 |                 LUT |
 | OBUF     |   15 |                  IO |
-| LUT3     |    8 |                 LUT |
-| CARRY4   |    5 |          CarryLogic |
-| LUT1     |    1 |                 LUT |
-| IBUF     |    1 |                  IO |
+| CARRY4   |   12 |          CarryLogic |
+| LUT4     |    9 |                 LUT |
+| LUT3     |    9 |                 LUT |
+| FDCE     |    6 |        Flop & Latch |
+| LUT1     |    4 |                 LUT |
+| MUXF7    |    3 |               MuxFx |
+| LUT5     |    3 |                 LUT |
+| IBUF     |    2 |                  IO |
+| LUT2     |    1 |                 LUT |
 | BUFG     |    1 |               Clock |
 +----------+------+---------------------+
 

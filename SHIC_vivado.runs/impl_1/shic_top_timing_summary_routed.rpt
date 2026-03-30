@@ -1,7 +1,7 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
-| Date         : Mon Mar 30 13:30:28 2026
+| Date         : Mon Mar 30 14:36:10 2026
 | Host         : MGM-ECT-SSL-PC02 running 64-bit major release  (build 9200)
 | Command      : report_timing_summary -max_paths 10 -file shic_top_timing_summary_routed.rpt -pb shic_top_timing_summary_routed.pb -rpx shic_top_timing_summary_routed.rpx -warn_on_violation
 | Design       : shic_top
@@ -52,7 +52,9 @@ Table of Contents
 
 1. checking no_clock
 --------------------
- There are 17 register/latch pins with no clock driven by root clock pin: clk_100m (HIGH)
+ There are 45 register/latch pins with no clock driven by root clock pin: clk_100m (HIGH)
+
+ There are 6 register/latch pins with no clock driven by root clock pin: pc_reg/slow_clk_reg/Q (HIGH)
 
 
 2. checking constant_clock
@@ -67,21 +69,21 @@ Table of Contents
 
 4. checking unconstrained_internal_endpoints
 --------------------------------------------
- There are 17 pins that are not constrained for maximum delay. (HIGH)
+ There are 57 pins that are not constrained for maximum delay. (HIGH)
 
  There are 0 pins that are not constrained for maximum delay due to constant clock.
 
 
 5. checking no_input_delay
 --------------------------
- There are 0 input ports with no input delay specified.
+ There is 1 input port with no input delay specified. (HIGH)
 
  There are 0 input ports with no input delay but user has a false path constraint.
 
 
 6. checking no_output_delay
 ---------------------------
- There are 8 ports with no output delay specified. (HIGH)
+ There are 15 ports with no output delay specified. (HIGH)
 
  There are 0 ports with no output delay but user has a false path constraint
 
