@@ -1,7 +1,7 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
-| Date         : Sat Mar 28 16:34:25 2026
+| Date         : Mon Mar 30 13:29:38 2026
 | Host         : MGM-ECT-SSL-PC02 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file shic_top_utilization_synth.rpt -pb shic_top_utilization_synth.pb
 | Design       : shic_top
@@ -30,13 +30,13 @@ Table of Contents
 +-------------------------+------+-------+-----------+-------+
 |        Site Type        | Used | Fixed | Available | Util% |
 +-------------------------+------+-------+-----------+-------+
-| Slice LUTs*             |   41 |     0 |     63400 |  0.06 |
-|   LUT as Logic          |   41 |     0 |     63400 |  0.06 |
+| Slice LUTs*             |    5 |     0 |     63400 | <0.01 |
+|   LUT as Logic          |    5 |     0 |     63400 | <0.01 |
 |   LUT as Memory         |    0 |     0 |     19000 |  0.00 |
-| Slice Registers         |   47 |     0 |    126800 |  0.04 |
-|   Register as Flip Flop |   47 |     0 |    126800 |  0.04 |
+| Slice Registers         |   17 |     0 |    126800 |  0.01 |
+|   Register as Flip Flop |   17 |     0 |    126800 |  0.01 |
 |   Register as Latch     |    0 |     0 |    126800 |  0.00 |
-| F7 Muxes                |    4 |     0 |     31700 |  0.01 |
+| F7 Muxes                |    0 |     0 |     31700 |  0.00 |
 | F8 Muxes                |    0 |     0 |     15850 |  0.00 |
 +-------------------------+------+-------+-----------+-------+
 * Warning! The Final LUT count, after physical optimizations and full implementation, is typically lower. Run opt_design after synthesis, if not already completed, for a more realistic count.
@@ -55,7 +55,7 @@ Table of Contents
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
 | 0     |          Yes |           - |          Set |
-| 30    |          Yes |           - |        Reset |
+| 0     |          Yes |           - |        Reset |
 | 0     |          Yes |         Set |            - |
 | 17    |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
@@ -90,7 +90,7 @@ Table of Contents
 +-----------------------------+------+-------+-----------+-------+
 |          Site Type          | Used | Fixed | Available | Util% |
 +-----------------------------+------+-------+-----------+-------+
-| Bonded IOB                  |   18 |     0 |       210 |  8.57 |
+| Bonded IOB                  |   16 |     0 |       210 |  7.62 |
 | Bonded IPADs                |    0 |     0 |         2 |  0.00 |
 | PHY_CONTROL                 |    0 |     0 |         6 |  0.00 |
 | PHASER_REF                  |    0 |     0 |         6 |  0.00 |
@@ -112,7 +112,7 @@ Table of Contents
 +------------+------+-------+-----------+-------+
 |  Site Type | Used | Fixed | Available | Util% |
 +------------+------+-------+-----------+-------+
-| BUFGCTRL   |    2 |     0 |        32 |  6.25 |
+| BUFGCTRL   |    1 |     0 |        32 |  3.13 |
 | BUFIO      |    0 |     0 |        24 |  0.00 |
 | MMCME2_ADV |    0 |     0 |         6 |  0.00 |
 | PLLE2_ADV  |    0 |     0 |         6 |  0.00 |
@@ -146,19 +146,13 @@ Table of Contents
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| FDCE     |   30 |        Flop & Latch |
 | FDRE     |   17 |        Flop & Latch |
-| LUT6     |   16 |                 LUT |
 | OBUF     |   15 |                  IO |
-| LUT3     |   14 |                 LUT |
-| LUT4     |   13 |                 LUT |
-| LUT5     |    8 |                 LUT |
-| LUT2     |    6 |                 LUT |
+| LUT3     |    8 |                 LUT |
 | CARRY4   |    5 |          CarryLogic |
-| MUXF7    |    4 |               MuxFx |
-| LUT1     |    3 |                 LUT |
-| IBUF     |    3 |                  IO |
-| BUFG     |    2 |               Clock |
+| LUT1     |    1 |                 LUT |
+| IBUF     |    1 |                  IO |
+| BUFG     |    1 |               Clock |
 +----------+------+---------------------+
 
 

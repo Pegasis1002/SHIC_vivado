@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1774695846">
+<GenRun Id="synth_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1774857554">
   <File Type="PA-TCL" Name="shic_top.tcl"/>
   <File Type="RDS-PROPCONSTRS" Name="shic_top_drc_synth.rpt"/>
   <File Type="REPORTS-TCL" Name="shic_top_reports.tcl"/>
@@ -54,6 +54,13 @@
       </FileInfo>
     </File>
     <File Path="$PPRDIR/../SHIC/rtl/pc.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../SHIC/rtl/shic_imem.sv">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>

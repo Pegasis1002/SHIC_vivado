@@ -14,9 +14,9 @@ Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
 INFO: Launching helper process for spawning children vivado processes
-INFO: Helper process launched with PID 11736 
+INFO: Helper process launched with PID 17076 
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 408.957 ; gain = 95.672
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 409.039 ; gain = 95.965
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'shic_top' [C:/Users/Students/Piyush/SHIC/rtl/shic_top.sv:3]
 INFO: [Synth 8-6157] synthesizing module 'shic_pc' [C:/Users/Students/Piyush/SHIC/rtl/pc.sv:3]
@@ -29,15 +29,83 @@ INFO: [Synth 8-6155] done synthesizing module 'full_adder' (2#1) [C:/Users/Stude
 INFO: [Synth 8-6155] done synthesizing module 'adder_4bit' (3#1) [C:/Users/Students/Piyush/SHIC/rtl/alu/4bit_adder.sv:3]
 INFO: [Synth 8-6155] done synthesizing module 'adder_8bit' (4#1) [C:/Users/Students/Piyush/SHIC/rtl/alu/8bit_adder.sv:3]
 INFO: [Synth 8-6155] done synthesizing module 'adder_32bit' (5#1) [C:/Users/Students/Piyush/SHIC/rtl/alu/32bit_adder.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'imem' [C:/Users/Students/Piyush/SHIC/rtl/shic_imem.sv:3]
+WARNING: [Synth 8-3848] Net inst in module/entity imem does not have driver. [C:/Users/Students/Piyush/SHIC/rtl/shic_imem.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'imem' (6#1) [C:/Users/Students/Piyush/SHIC/rtl/shic_imem.sv:3]
 INFO: [Synth 8-6157] synthesizing module 'display_controller' [C:/Users/Students/Piyush/SHIC/rtl/display_controller.sv:1]
 INFO: [Synth 8-226] default block is never used [C:/Users/Students/Piyush/SHIC/rtl/display_controller.sv:18]
 INFO: [Synth 8-6157] synthesizing module 'hex_to_7seg' [C:/Users/Students/Piyush/SHIC/rtl/utils/hext_to_7seg.sv:3]
 INFO: [Synth 8-226] default block is never used [C:/Users/Students/Piyush/SHIC/rtl/utils/hext_to_7seg.sv:11]
-INFO: [Synth 8-6155] done synthesizing module 'hex_to_7seg' (6#1) [C:/Users/Students/Piyush/SHIC/rtl/utils/hext_to_7seg.sv:3]
-INFO: [Synth 8-6155] done synthesizing module 'display_controller' (7#1) [C:/Users/Students/Piyush/SHIC/rtl/display_controller.sv:1]
-INFO: [Synth 8-6155] done synthesizing module 'shic_top' (8#1) [C:/Users/Students/Piyush/SHIC/rtl/shic_top.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'hex_to_7seg' (7#1) [C:/Users/Students/Piyush/SHIC/rtl/utils/hext_to_7seg.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'display_controller' (8#1) [C:/Users/Students/Piyush/SHIC/rtl/display_controller.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'shic_top' (9#1) [C:/Users/Students/Piyush/SHIC/rtl/shic_top.sv:3]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[31]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[30]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[29]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[28]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[27]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[26]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[25]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[24]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[23]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[22]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[21]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[20]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[19]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[18]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[17]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[16]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[15]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[14]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[13]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[12]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[11]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[10]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[9]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[8]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[7]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[6]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[5]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[4]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[3]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[2]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[1]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[0]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[31]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[30]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[29]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[28]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[27]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[26]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[25]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[24]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[23]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[22]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[21]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[20]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[19]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[18]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[17]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[16]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[15]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[14]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[13]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[12]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[11]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[10]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[9]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[8]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[7]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[6]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[5]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[4]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[3]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[2]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[1]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[0]
+WARNING: [Synth 8-3331] design shic_top has unconnected port clk
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 463.391 ; gain = 150.105
+Finished RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 463.375 ; gain = 150.301
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -50,10 +118,10 @@ Report Check Netlist:
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 463.391 ; gain = 150.105
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 463.375 ; gain = 150.301
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 463.391 ; gain = 150.105
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 463.375 ; gain = 150.301
 ---------------------------------------------------------------------------------
 INFO: [Device 21-403] Loading part xc7a100tcsg324-1
 INFO: [Project 1-570] Preparing netlist for logic optimization
@@ -78,25 +146,25 @@ Completed Processing XDC Constraints
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 805.262 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 807.234 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 805.262 ; gain = 491.977
+Finished Constraint Validation : Time (s): cpu = 00:00:03 ; elapsed = 00:00:08 . Memory (MB): peak = 807.234 ; gain = 494.160
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a100tcsg324-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 805.262 ; gain = 491.977
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:03 ; elapsed = 00:00:08 . Memory (MB): peak = 807.234 ; gain = 494.160
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 805.262 ; gain = 491.977
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:03 ; elapsed = 00:00:08 . Memory (MB): peak = 807.234 ; gain = 494.160
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 805.262 ; gain = 491.977
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:08 . Memory (MB): peak = 807.234 ; gain = 494.160
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -112,6 +180,7 @@ Detailed RTL Component Info :
 	   2 Input      1 Bit         XORs := 64    
 +---Registers : 
 	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
 ---------------------------------------------------------------------------------
 Finished RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -123,6 +192,7 @@ Module shic_pc
 Detailed RTL Component Info : 
 +---Registers : 
 	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
 Module full_adder 
 Detailed RTL Component Info : 
 +---XORs : 
@@ -143,12 +213,42 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 Warning: Parallel synthesis criteria is not met 
-INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pc_reg/pc_reg[0] )
-INFO: [Synth 8-3333] propagating constant 0 across sequential element (\pc_reg/pc_reg[1] )
+WARNING: [Synth 8-3331] design shic_top has unconnected port clk
+WARNING: [Synth 8-3332] Sequential element (pc_reg/slow_clk_reg) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[31]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[30]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[29]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[28]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[27]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[26]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[25]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[24]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[23]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[22]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[21]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[20]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[19]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[18]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[17]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[16]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[15]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[14]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[13]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[12]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[11]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[10]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[9]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[8]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[7]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[6]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[5]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[4]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[3]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[2]) is unused and will be removed from module shic_top.
 WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[1]) is unused and will be removed from module shic_top.
 WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[0]) is unused and will be removed from module shic_top.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:05 ; elapsed = 00:00:08 . Memory (MB): peak = 805.262 ; gain = 491.977
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:04 ; elapsed = 00:00:08 . Memory (MB): peak = 807.234 ; gain = 494.160
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -160,13 +260,13 @@ Report RTL Partitions:
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 805.262 ; gain = 491.977
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:06 ; elapsed = 00:00:13 . Memory (MB): peak = 807.234 ; gain = 494.160
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 805.262 ; gain = 491.977
+Finished Timing Optimization : Time (s): cpu = 00:00:06 ; elapsed = 00:00:13 . Memory (MB): peak = 807.234 ; gain = 494.160
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -178,7 +278,7 @@ Report RTL Partitions:
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 812.141 ; gain = 498.855
+Finished Technology Mapping : Time (s): cpu = 00:00:06 ; elapsed = 00:00:13 . Memory (MB): peak = 812.086 ; gain = 499.012
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -202,7 +302,7 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 812.141 ; gain = 498.855
+Finished IO Insertion : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 812.086 ; gain = 499.012
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -215,7 +315,7 @@ Report Check Netlist:
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 812.141 ; gain = 498.855
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 812.086 ; gain = 499.012
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -227,25 +327,25 @@ Report RTL Partitions:
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 812.141 ; gain = 498.855
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 812.086 ; gain = 499.012
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 812.141 ; gain = 498.855
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 812.086 ; gain = 499.012
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 812.141 ; gain = 498.855
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 812.086 ; gain = 499.012
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 812.141 ; gain = 498.855
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 812.086 ; gain = 499.012
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -261,37 +361,30 @@ Report Cell Usage:
 +------+-------+------+
 |      |Cell   |Count |
 +------+-------+------+
-|1     |BUFG   |     2|
+|1     |BUFG   |     1|
 |2     |CARRY4 |     5|
-|3     |LUT1   |     3|
-|4     |LUT2   |     6|
-|5     |LUT3   |    14|
-|6     |LUT4   |    13|
-|7     |LUT5   |     8|
-|8     |LUT6   |    16|
-|9     |MUXF7  |     4|
-|10    |FDCE   |    30|
-|11    |FDRE   |    17|
-|12    |IBUF   |     3|
-|13    |OBUF   |    15|
+|3     |LUT1   |     1|
+|4     |LUT3   |     8|
+|5     |FDRE   |    17|
+|6     |IBUF   |     1|
+|7     |OBUF   |    15|
 +------+-------+------+
 
 Report Instance Areas: 
 +------+----------+-------------------+------+
 |      |Instance  |Module             |Cells |
 +------+----------+-------------------+------+
-|1     |top       |                   |   136|
+|1     |top       |                   |    48|
 |2     |  display |display_controller |    31|
-|3     |  pc_reg  |shic_pc            |    85|
 +------+----------+-------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:07 ; elapsed = 00:00:13 . Memory (MB): peak = 812.141 ; gain = 498.855
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 812.086 ; gain = 499.012
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 2 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:03 ; elapsed = 00:00:09 . Memory (MB): peak = 812.141 ; gain = 156.984
-Synthesis Optimization Complete : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 812.141 ; gain = 498.855
+Synthesis finished with 0 errors, 0 critical warnings and 34 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 812.086 ; gain = 155.152
+Synthesis Optimization Complete : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 812.086 ; gain = 499.012
 INFO: [Project 1-571] Translating synthesized netlist
-INFO: [Netlist 29-17] Analyzing 12 Unisim elements for replacement
+INFO: [Netlist 29-17] Analyzing 6 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
@@ -299,11 +392,413 @@ INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
 INFO: [Common 17-83] Releasing license: Synthesis
-32 Infos, 5 Warnings, 3 Critical Warnings and 0 Errors encountered.
+32 Infos, 103 Warnings, 3 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:09 ; elapsed = 00:00:15 . Memory (MB): peak = 824.094 ; gain = 523.637
+synth_design: Time (s): cpu = 00:00:08 ; elapsed = 00:00:16 . Memory (MB): peak = 827.379 ; gain = 527.160
 WARNING: [Constraints 18-5210] No constraint will be written out.
 INFO: [Common 17-1381] The checkpoint 'C:/Users/Students/Piyush/SHIC_vivado/SHIC_vivado.runs/synth_1/shic_top.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file shic_top_utilization_synth.rpt -pb shic_top_utilization_synth.pb
-report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 824.094 ; gain = 0.000
-INFO: [Common 17-206] Exiting Vivado at Sat Mar 28 16:34:25 2026...
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 827.379 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Mon Mar 30 13:29:06 2026...
+
+*** Running vivado
+    with args -log shic_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source shic_top.tcl
+
+
+****** Vivado v2018.2 (64-bit)
+  **** SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+  **** IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source shic_top.tcl -notrace
+Command: synth_design -top shic_top -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 16836 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 409.023 ; gain = 95.762
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'shic_top' [C:/Users/Students/Piyush/SHIC/rtl/shic_top.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'shic_pc' [C:/Users/Students/Piyush/SHIC/rtl/pc.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'shic_pc' (1#1) [C:/Users/Students/Piyush/SHIC/rtl/pc.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'adder_32bit' [C:/Users/Students/Piyush/SHIC/rtl/alu/32bit_adder.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'adder_8bit' [C:/Users/Students/Piyush/SHIC/rtl/alu/8bit_adder.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'adder_4bit' [C:/Users/Students/Piyush/SHIC/rtl/alu/4bit_adder.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'full_adder' [C:/Users/Students/Piyush/SHIC/rtl/alu/full_adder.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'full_adder' (2#1) [C:/Users/Students/Piyush/SHIC/rtl/alu/full_adder.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'adder_4bit' (3#1) [C:/Users/Students/Piyush/SHIC/rtl/alu/4bit_adder.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'adder_8bit' (4#1) [C:/Users/Students/Piyush/SHIC/rtl/alu/8bit_adder.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'adder_32bit' (5#1) [C:/Users/Students/Piyush/SHIC/rtl/alu/32bit_adder.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'imem' [C:/Users/Students/Piyush/SHIC/rtl/shic_imem.sv:3]
+WARNING: [Synth 8-3848] Net inst in module/entity imem does not have driver. [C:/Users/Students/Piyush/SHIC/rtl/shic_imem.sv:5]
+INFO: [Synth 8-6155] done synthesizing module 'imem' (6#1) [C:/Users/Students/Piyush/SHIC/rtl/shic_imem.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'display_controller' [C:/Users/Students/Piyush/SHIC/rtl/display_controller.sv:1]
+INFO: [Synth 8-226] default block is never used [C:/Users/Students/Piyush/SHIC/rtl/display_controller.sv:18]
+INFO: [Synth 8-6157] synthesizing module 'hex_to_7seg' [C:/Users/Students/Piyush/SHIC/rtl/utils/hext_to_7seg.sv:3]
+INFO: [Synth 8-226] default block is never used [C:/Users/Students/Piyush/SHIC/rtl/utils/hext_to_7seg.sv:11]
+INFO: [Synth 8-6155] done synthesizing module 'hex_to_7seg' (7#1) [C:/Users/Students/Piyush/SHIC/rtl/utils/hext_to_7seg.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'display_controller' (8#1) [C:/Users/Students/Piyush/SHIC/rtl/display_controller.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'shic_top' (9#1) [C:/Users/Students/Piyush/SHIC/rtl/shic_top.sv:3]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[31]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[30]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[29]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[28]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[27]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[26]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[25]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[24]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[23]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[22]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[21]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[20]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[19]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[18]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[17]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[16]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[15]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[14]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[13]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[12]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[11]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[10]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[9]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[8]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[7]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[6]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[5]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[4]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[3]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[2]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[1]
+WARNING: [Synth 8-3331] design imem has unconnected port inst[0]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[31]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[30]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[29]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[28]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[27]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[26]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[25]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[24]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[23]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[22]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[21]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[20]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[19]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[18]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[17]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[16]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[15]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[14]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[13]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[12]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[11]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[10]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[9]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[8]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[7]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[6]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[5]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[4]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[3]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[2]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[1]
+WARNING: [Synth 8-3331] design imem has unconnected port addr[0]
+WARNING: [Synth 8-3331] design shic_top has unconnected port clk
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 463.879 ; gain = 150.617
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 463.879 ; gain = 150.617
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 463.879 ; gain = 150.617
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Students/Piyush/SHIC_vivado/SHIC_vivado.srcs/constrs_1/new/NexysA7.xdc]
+WARNING: [Vivado 12-507] No nets matched 'clk_IBUF'. [C:/Users/Students/Piyush/SHIC_vivado/SHIC_vivado.srcs/constrs_1/new/NexysA7.xdc:1]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Students/Piyush/SHIC_vivado/SHIC_vivado.srcs/constrs_1/new/NexysA7.xdc:1]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'clk_btn'. [C:/Users/Students/Piyush/SHIC_vivado/SHIC_vivado.srcs/constrs_1/new/NexysA7.xdc:28]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Students/Piyush/SHIC_vivado/SHIC_vivado.srcs/constrs_1/new/NexysA7.xdc:28]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'clk_btn_IBUF'. [C:/Users/Students/Piyush/SHIC_vivado/SHIC_vivado.srcs/constrs_1/new/NexysA7.xdc:29]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Students/Piyush/SHIC_vivado/SHIC_vivado.srcs/constrs_1/new/NexysA7.xdc:29]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [C:/Users/Students/Piyush/SHIC_vivado/SHIC_vivado.srcs/constrs_1/new/NexysA7.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Students/Piyush/SHIC_vivado/SHIC_vivado.srcs/constrs_1/new/NexysA7.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/shic_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/shic_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 805.902 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:04 ; elapsed = 00:00:08 . Memory (MB): peak = 805.902 ; gain = 492.641
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:04 ; elapsed = 00:00:08 . Memory (MB): peak = 805.902 ; gain = 492.641
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:04 ; elapsed = 00:00:08 . Memory (MB): peak = 805.902 ; gain = 492.641
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:08 . Memory (MB): peak = 805.902 ; gain = 492.641
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 64    
++---Registers : 
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module shic_pc 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
+Module full_adder 
+Detailed RTL Component Info : 
++---XORs : 
+	   2 Input      1 Bit         XORs := 2     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+WARNING: [Synth 8-3331] design shic_top has unconnected port clk
+WARNING: [Synth 8-3332] Sequential element (pc_reg/slow_clk_reg) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[31]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[30]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[29]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[28]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[27]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[26]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[25]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[24]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[23]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[22]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[21]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[20]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[19]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[18]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[17]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[16]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[15]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[14]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[13]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[12]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[11]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[10]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[9]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[8]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[7]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[6]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[5]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[4]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[3]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[2]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[1]) is unused and will be removed from module shic_top.
+WARNING: [Synth 8-3332] Sequential element (pc_reg/pc_reg[0]) is unused and will be removed from module shic_top.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:04 ; elapsed = 00:00:08 . Memory (MB): peak = 805.902 ; gain = 492.641
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:06 ; elapsed = 00:00:13 . Memory (MB): peak = 805.902 ; gain = 492.641
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:06 ; elapsed = 00:00:13 . Memory (MB): peak = 805.902 ; gain = 492.641
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:06 ; elapsed = 00:00:13 . Memory (MB): peak = 809.453 ; gain = 496.191
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 809.453 ; gain = 496.191
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 809.453 ; gain = 496.191
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 809.453 ; gain = 496.191
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 809.453 ; gain = 496.191
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 809.453 ; gain = 496.191
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 809.453 ; gain = 496.191
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |     5|
+|3     |LUT1   |     1|
+|4     |LUT3   |     8|
+|5     |FDRE   |    17|
+|6     |IBUF   |     1|
+|7     |OBUF   |    15|
++------+-------+------+
+
+Report Instance Areas: 
++------+----------+-------------------+------+
+|      |Instance  |Module             |Cells |
++------+----------+-------------------+------+
+|1     |top       |                   |    48|
+|2     |  display |display_controller |    31|
++------+----------+-------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 809.453 ; gain = 496.191
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 34 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:04 ; elapsed = 00:00:09 . Memory (MB): peak = 809.453 ; gain = 154.168
+Synthesis Optimization Complete : Time (s): cpu = 00:00:07 ; elapsed = 00:00:14 . Memory (MB): peak = 809.453 ; gain = 496.191
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 6 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+32 Infos, 103 Warnings, 3 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:08 ; elapsed = 00:00:15 . Memory (MB): peak = 823.383 ; gain = 523.023
+WARNING: [Constraints 18-5210] No constraint will be written out.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Students/Piyush/SHIC_vivado/SHIC_vivado.runs/synth_1/shic_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file shic_top_utilization_synth.rpt -pb shic_top_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 823.383 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Mon Mar 30 13:29:38 2026...
